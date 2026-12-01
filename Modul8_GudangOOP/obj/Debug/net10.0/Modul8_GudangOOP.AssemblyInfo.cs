@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Modul8_GudangOOP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fa7e613bab6e1c20750ec97306e61ba96c22a012")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bb619d6a78cd9084665a37680b0fc332637b0f64")]
 [assembly: System.Reflection.AssemblyProductAttribute("Modul8_GudangOOP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Modul8_GudangOOP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

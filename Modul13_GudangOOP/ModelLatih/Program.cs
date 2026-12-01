@@ -39,7 +39,7 @@ Console.WriteLine($"Akurasi Macro: {metrics.MacroAccuracy:P2}");
 
 // Uji prediksi beberapa sampel suhu
 var predEngine = context.Model.CreatePredictionEngine<TemperatureData, TemperaturePrediction>(model);
-float[] testTemps = { 24.0f, 30.5f, 36.2f, 37.8f, 39.5f, 44.0f };
+float[] testTemps = { 25.5f, 30.5f, 34.5f, 35.5f, 37.8f, 44.0f };
 Console.WriteLine("\n--- Uji Prediksi Sampel ---");
 foreach (var temp in testTemps)
 {

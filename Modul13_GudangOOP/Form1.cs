@@ -255,7 +255,7 @@ public partial class Form1 : Form
             }
             else
             {
-                hasilPrediksi = suhuNilai >= 37.5f ? "Danger" : "Normal";
+                hasilPrediksi = suhuNilai >= 35.0f ? "Danger" : "Normal";
             }
 
             lblKlasifikasi.Text = hasilPrediksi;
@@ -366,8 +366,8 @@ public partial class Form1 : Form
 
     private void SimulationTimer_Tick(object? sender, EventArgs e)
     {
-        // Simulasi suhu acak antara 28.0 s.d 43.0 C agar kedua kelas Normal & Danger muncul
-        float simSuhu = (float)(random.NextDouble() * (43.0 - 28.0) + 28.0);
+        // Simulasi suhu acak antara 25.0 s.d 45.0 C agar kedua kelas Normal & Danger muncul
+        float simSuhu = (float)(random.NextDouble() * (45.0 - 25.0) + 25.0);
         string dataSimulasi = $"Suhu: {simSuhu.ToString("F1", CultureInfo.InvariantCulture)}";
         ProcessTemperatureData(dataSimulasi);
     }
