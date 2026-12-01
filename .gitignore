@@ -1,51 +1,87 @@
 # ============================================================
-# .gitignore untuk proyek C# / ASP.NET Core
+# .gitignore untuk Proyek C# (.NET / ASP.NET / WinForms / ML.NET / ESP32)
 # ============================================================
 
-# Build output
-bin/
-obj/
+# 1. Build output & hasil kompilasi (.NET / Visual Studio)
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+*.dll
+*.exe
+*.pdb
+*.cache
 
-# User-specific Visual Studio files
-*.user
-*.suo
+# 2. Visual Studio & User-specific files
 .vs/
+*.user
+*.csproj.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.sln.iml
 
-# Rider
+# 3. JetBrains Rider & VS Code
 .idea/
-
-# VS Code (optional — hapus baris ini kalau mau share settings tim)
 .vscode/
 
-# NuGet
+# 4. NuGet Packages & Restore Cache
 *.nupkg
 *.snupkg
 .nuget/
 packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
 
-# SQLite database (data lokal, jangan di-push)
+# 5. Database lokal (SQLite)
 *.db
 *.db-shm
 *.db-wal
+*.sqlite
+*.sqlite3
 
-# Log files
+# 6. Hasil Logging & File Output Lokal (Modul 12 - 14)
+data_suhu.csv
 *.log
 logs/
+**/ModelLatih/*.zip
 
-# ASP.NET Core Data Protection keys
-DataProtection-Keys/
+# 7. Firmware / Arduino / ESP32 build temp & Driver Installer
+build/
+*.ino.bin
+*.ino.elf
+*.ino.map
+*.msi
+CP210x*
 
-# Publish output
+# 8. Test Results & Publish Output
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
 publish/
 **/publish/
+DataProtection-Keys/
 
-# Environment & secrets (JANGAN PERNAH PUSH INI)
+# 9. Environment, Credentials & Secrets (JANGAN PERNAH PUSH KE GITHUB)
+.env
+.env.*
 appsettings.Production.json
 *.pfx
 *.pem
+*.key
 secrets.json
 
-# OS files
+# 10. File Sistem Operasi (Windows / macOS)
 .DS_Store
 Thumbs.db
 desktop.ini
+$RECYCLE.BIN/
